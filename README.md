@@ -16,3 +16,5 @@ pip install pyautogui keyboard numpy Pillow
 
 基于屏幕识别,请勿遮挡屏幕
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/98e19f4a-558f-4766-aabb-e13bf1430e4f" />
+
