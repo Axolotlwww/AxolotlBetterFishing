@@ -2,8 +2,6 @@ import pyautogui
 import time
 import keyboard
 import threading
-import sys
-import cv2
 import numpy as np
 from PIL import ImageGrab
 from collections import deque
@@ -16,9 +14,9 @@ exit_flag = False
 
 que = deque(maxlen=50)
 ticks=[5,10,15,20,25]
-
+"""
 def locate(template_path, confidence=0.8, screen=None):
-    """
+    
     在屏幕（或给定图像）中查找模板位置，支持透明 PNG 掩码和模糊匹配。
 
     参数：
@@ -29,7 +27,7 @@ def locate(template_path, confidence=0.8, screen=None):
     返回：
         如果找到：返回左上角坐标 (left, top)          # 文档未改，但实际返回中央坐标
         如果未找到：返回 False
-    """
+    
     # 读取模板（保留 Alpha 通道）
     template = cv2.imread(template_path, cv2.IMREAD_UNCHANGED)
     if template is None:
@@ -65,7 +63,7 @@ def locate(template_path, confidence=0.8, screen=None):
         # ------------------------------------
     else:
         return False
-    
+"""
 def esc_watcher():
     global exit_flag
     while not exit_flag:
