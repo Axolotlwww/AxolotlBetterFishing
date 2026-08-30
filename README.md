@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="12" src="https://github.com/user-attachments/assets/23f4980c-f702-4b19-abd6-7d3182aea1c3" /># Betterkkfish
+
 一个针对minecraft服务器星露谷钓鱼插件的自动脚本
 
 暂时只适配了win10的1920*1080分辨率
