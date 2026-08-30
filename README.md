@@ -1,0 +1,2 @@
+# Betterkkfish
+一个针对minecraft服务器星露谷钓鱼插件的自动脚本
