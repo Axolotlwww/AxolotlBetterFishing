@@ -12,7 +12,7 @@ Minecraft Java 的纯视觉自动钓鱼脚本，面向装有 **CustomFishing** �
 pip install numpy opencv-python keyboard oclock pillow mss
 ```
 
-只需要 `AxolotlBetterFishing.py` 一个文件，放进任意目录即可。
+只需要 `AxolotlBetterFishing.py` 一个文件，放进任意目录即可,建议用v5
 
 ## 运行
 
